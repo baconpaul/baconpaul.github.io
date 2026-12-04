@@ -90,6 +90,26 @@ h3 {
   flex-wrap: wrap;
   gap: 0.5rem 1.2rem;
 }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.avatar {
+  display: block;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+.avatar img {
+  width: 36px;
+  height: 36px;
+}
+.avatar:hover {
+  border-color: var(--accent);
+}
 .wordmark {
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -125,6 +145,15 @@ h3 {
 }
 .hero h1 {
   font-size: clamp(2.4rem, 6vw, 3.6rem);
+}
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.8rem, 2vw, 1.2rem);
+}
+.hero-title .avatar img {
+  width: clamp(3.4rem, 8.5vw, 5rem);
+  height: clamp(3.4rem, 8.5vw, 5rem);
 }
 .hero .tagline {
   color: var(--accent);
@@ -408,6 +437,13 @@ h3 {
   color: var(--ink-soft);
   font-size: 0.95rem;
   margin-top: 0.15rem;
+}
+
+.avatar-large {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
 }
 
 /* ---- back link ---- */
