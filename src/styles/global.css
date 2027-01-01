@@ -363,6 +363,11 @@ h3 {
   transform: translateY(-3px);
   box-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.45);
 }
+.release-body {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
 .release-body h3 {
   font-size: 1.35rem;
   margin-top: -0.15rem;
@@ -387,6 +392,22 @@ h3 {
 .release-body p a {
   color: var(--accent);
   text-underline-offset: 2px;
+}
+.streaming {
+  display: flex;
+  gap: 1.1rem;
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+.streaming a {
+  color: var(--ink-soft);
+  transition: color 0.15s ease;
+}
+.streaming a:hover {
+  color: var(--accent);
+}
+.streaming svg {
+  display: block;
 }
 @media (max-width: 560px) {
   .release {
